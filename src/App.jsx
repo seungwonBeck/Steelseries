@@ -6,14 +6,15 @@ import HomePage from './components/HomePage'
 import ProductDetail from './components/ProductDetail'
 import ProductList from './components/ProductList'
 import { products } from './data/products'
+import { assetUrl } from './utils/assetUrl'
 import './ProjectSteelSeries.css'
 
 const heroImages = [
-  '/Project_steelseries_img/main1.jpg',
-  '/Project_steelseries_img/main2.jpg',
-  '/Project_steelseries_img/main3.jpg',
-  '/Project_steelseries_img/main4.jpg',
-  '/Project_steelseries_img/main5.jpg',
+  assetUrl('main1.jpg'),
+  assetUrl('main2.jpg'),
+  assetUrl('main3.jpg'),
+  assetUrl('main4.jpg'),
+  assetUrl('main5.jpg'),
 ]
 
 const App = () => {

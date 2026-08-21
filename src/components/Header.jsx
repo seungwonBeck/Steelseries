@@ -1,4 +1,5 @@
 import { Menu, Search, ShoppingCart, X } from 'lucide-react'
+import { assetUrl } from '../utils/assetUrl'
 
 const Header = ({ isMenuOpen, onToggleMenu, onGoHome, onOpenProducts, onNavigateSection }) => {
   const handleNavigation = (callback) => {
@@ -9,7 +10,7 @@ const Header = ({ isMenuOpen, onToggleMenu, onGoHome, onOpenProducts, onNavigate
   return (
     <header className="site-header">
       <button className="brand" type="button" aria-label="메인 페이지로 이동" onClick={onGoHome}>
-        <img className="brand__logo" src="/Project_steelseries_img/logo.png" alt="SteelSeries" />
+        <img className="brand__logo" src={assetUrl('logo.png')} alt="SteelSeries" />
       </button>
 
       <nav className={`site-header__nav ${isMenuOpen ? 'is-open' : ''}`} aria-label="주요 메뉴">

@@ -1,24 +1,24 @@
 import { ArrowDown, ArrowRight, ArrowUpRight } from 'lucide-react'
+import { assetUrl } from '../utils/assetUrl'
 
-// 임시 이미지입니다. 실제 메인 이미지가 준비되면 이 배열의 경로만 교체하면 됩니다.
 const categoryFeatures = [
-  { category: '헤드셋', title: 'HEAR EVERYTHING', image: '/Project_steelseries_img/m9.webp', index: '01' },
-  { category: '마우스', title: 'MOVE FASTER', image: '/Project_steelseries_img/m1.webp', index: '02' },
-  { category: '키보드', title: 'ACT FIRST', image: '/Project_steelseries_img/m4.webp', index: '03' },
-  { category: '마이크', title: 'BE HEARD', image: '/Project_steelseries_img/m7.webp', index: '04' },
-  { category: '기타', title: 'COMPLETE THE SETUP', image: '/Project_steelseries_img/m11.webp', index: '05' },
+  { category: '헤드셋', title: 'HEAR EVERYTHING', image: assetUrl('m9.webp'), index: '01' },
+  { category: '마우스', title: 'MOVE FASTER', image: assetUrl('m1.webp'), index: '02' },
+  { category: '키보드', title: 'ACT FIRST', image: assetUrl('m4.webp'), index: '03' },
+  { category: '마이크', title: 'BE HEARD', image: assetUrl('m7.webp'), index: '04' },
+  { category: '기타', title: 'COMPLETE THE SETUP', image: assetUrl('m11.webp'), index: '05' },
 ]
 
 const featuredGear = [
-  { id: 4, category: '키보드', name: 'APEX PRO TKL GEN 3', image: '/Project_steelseries_img/m4.webp', copy: '속도와 정밀함을 위한 차세대 래피드 트리거.' },
-  { id: 2, category: '마우스', name: 'AEROX 3 WIRELESS', image: '/Project_steelseries_img/m2.webp', copy: '가벼운 움직임과 자유로운 무선 퍼포먼스.' },
-  { id: 10, category: '헤드셋', name: 'ARCTIS NOVA 7', image: '/Project_steelseries_img/m10.webp', copy: '모든 플랫폼을 하나로 연결하는 게임 오디오.' },
+  { id: 4, category: '키보드', name: 'Apex Pro TKL Gen 3', image: assetUrl('m4.webp'), copy: '속도와 정밀함을 위한 차세대 래피드 트리거.' },
+  { id: 2, category: '마우스', name: 'Aerox 3 Wireless Gen 2', image: assetUrl('m2.webp'), copy: '가벼운 움직임과 자유로운 무선 퍼포먼스.' },
+  { id: 10, category: '헤드셋', name: 'Arctis Nova 7 Wireless Gen 2', image: assetUrl('m10.webp'), copy: '모든 플랫폼을 하나로 연결하는 게임 오디오.' },
 ]
 
 const HomePage = ({ onSelectCategory, onOpenProduct }) => (
   <main className="home-page">
     <section className="home-hero" aria-labelledby="home-hero-title">
-      <img className="home-hero__image" src="/Project_steelseries_img/main1.jpg" alt="" />
+      <img className="home-hero__image" src={assetUrl('main1.jpg')} alt="" />
       <div className="home-hero__veil" aria-hidden="true" />
 
       <div className="home-hero__topline">
@@ -119,7 +119,7 @@ const HomePage = ({ onSelectCategory, onOpenProduct }) => (
     </section>
 
     <section className="home-gaming" id="gaming" aria-labelledby="gaming-title">
-      <img src="/Project_steelseries_img/main4.jpg" alt="" />
+      <img src={assetUrl('main4.jpg')} alt="" />
       <div className="home-gaming__overlay" aria-hidden="true" />
       <div className="home-gaming__content">
         <p className="home-section-label">04 / MADE WITH ESPORTS</p>
@@ -144,7 +144,7 @@ const HomePage = ({ onSelectCategory, onOpenProduct }) => (
         </a>
       </div>
       <div className="home-software__visual">
-        <img src="/Project_steelseries_img/main5.jpg" alt="" />
+        <img src={assetUrl('main5.jpg')} alt="" />
         <span>SONAR / MOMENTS / ENGINE</span>
       </div>
     </section>

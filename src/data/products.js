@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export const products = [
   // 마우스
   {
@@ -9,7 +11,7 @@ export const products = [
     price: '60,000원',
     tagline: '빠른 반응과 정확한 트래킹을 위한 유선 게이밍 마우스.',
     description: '8,500 DPI 센서와 6천만 회 클릭 내구성, 3존 RGB를 갖춘 가벼운 입문형 게이밍 마우스입니다.',
-    image: '/Project_steelseries_img/m1.webp',
+    image: assetUrl('m1.webp'),
     specs: ['유선 연결', '77 g 경량 설계', '8,500 DPI', '3-Zone RGB'],
   },
   {
@@ -20,7 +22,7 @@ export const products = [
     price: '165,000원',
     tagline: '초경량 구조와 자유로운 무선 플레이.',
     description: '타공형 셸과 선명한 RGB, 2.4 GHz 및 Bluetooth 연결을 지원하는 초경량 무선 마우스입니다.',
-    image: '/Project_steelseries_img/m2.webp',
+    image: assetUrl('m2.webp'),
     specs: ['2.4 GHz + Bluetooth', '초경량 셸', 'RGB 조명', '무선 연결'],
   },
   {
@@ -31,7 +33,7 @@ export const products = [
     price: '135,000원',
     tagline: '여러 장르를 하나의 초경량 마우스로.',
     description: '9개의 프로그래밍 가능한 버튼과 AquaBarrier 방수·방진 설계를 갖춘 멀티 장르 유선 마우스입니다.',
-    image: '/Project_steelseries_img/m3.webp',
+    image: assetUrl('m3.webp'),
     specs: ['유선 연결', '9개 버튼', 'IP54 보호', '3-Zone RGB'],
   },
   // 키보드
@@ -44,7 +46,7 @@ export const products = [
     price: '375,000원',
     tagline: '승리를 위해 더 빠르고 더 정밀하게.',
     description: 'OmniPoint 3.0 조절식 스위치와 Rapid Trigger, OLED 디스플레이를 갖춘 TKL 키보드입니다.',
-    image: '/Project_steelseries_img/m4.webp',
+    image: assetUrl('m4.webp'),
     specs: ['TKL 배열', 'OmniPoint 3.0', 'Rapid Trigger', 'OLED Display'],
   },
   {
@@ -55,7 +57,7 @@ export const products = [
     price: '300,000원',
     tagline: '작은 크기에 압축한 프로급 퍼포먼스.',
     description: '마우스 공간을 넓게 확보하는 60% 레이아웃과 조절식 HyperMagnetic 스위치를 적용했습니다.',
-    image: '/Project_steelseries_img/m5.webp',
+    image: assetUrl('m5.webp'),
     specs: ['60% 배열', '조절식 스위치', 'Rapid Tap', 'USB-C'],
   },
   {
@@ -66,7 +68,7 @@ export const products = [
     price: '90,000원',
     tagline: '조용하고 단단한 데일리 게이밍 키보드.',
     description: '저소음 스위치와 IP32 방수, 8존 RGB 조명을 지원하는 실용적인 텐키리스 키보드입니다.',
-    image: '/Project_steelseries_img/m6.webp',
+    image: assetUrl('m6.webp'),
     specs: ['TKL 배열', 'IP32 방수 등급', '저소음 스위치', '8-Zone RGB'],
   },
   // 마이크
@@ -79,7 +81,7 @@ export const products = [
     price: '270,000원',
     tagline: '게임과 스트리밍을 위해 설계된 목소리.',
     description: '대형 캡슐과 LED 레벨 미터, 충격 흡수 마운트를 결합한 USB-C 콘덴서 마이크입니다.',
-    image: '/Project_steelseries_img/m7.webp',
+    image: assetUrl('m7.webp'),
     specs: ['USB-C', '25 mm Capsule', 'LED Level', 'Shock Mount'],
   },
   {
@@ -90,7 +92,7 @@ export const products = [
     price: '525,000원',
     tagline: '한 단계 높은 올인원 스트리밍 스튜디오.',
     description: '프로급 XLR 마이크와 RGB 스트림 믹서, 듀얼 PC 연결을 지원하는 방송용 오디오 시스템입니다.',
-    image: '/Project_steelseries_img/m8.webp',
+    image: assetUrl('m8.webp'),
     specs: ['XLR 연결', 'Stream Mixer', 'Dual PC', 'Sonar Audio'],
   },
   // 헤드셋
@@ -102,7 +104,7 @@ export const products = [
     price: '210,000원',
     tagline: '어떤 플랫폼에서도 선명한 게임 사운드.',
     description: '100개 이상의 오디오 프리셋과 60시간 배터리, 빠른 무선 전환을 지원하는 헤드셋입니다.',
-    image: '/Project_steelseries_img/m9.webp',
+    image: assetUrl('m9.webp'),
     specs: ['60-Hour Battery', '2.4 GHz + BT', 'Quick Switch', 'USB-C'],
   },
   {
@@ -114,7 +116,7 @@ export const products = [
     price: '300,000원',
     tagline: '몰입감과 연결성을 모두 놓치지 않는 선택.',
     description: '동시 Bluetooth와 50시간 이상의 배터리, 멀티 플랫폼 연결을 갖춘 프리미엄 무선 헤드셋입니다.',
-    image: '/Project_steelseries_img/m10.webp',
+    image: assetUrl('m10.webp'),
     specs: ['50+ Hour Battery', 'Simultaneous BT', 'Spatial Audio', 'Multi Platform'],
   },
   // 기타
@@ -127,7 +129,7 @@ export const products = [
     price: '225,000원',
     tagline: '게임 오디오를 더 깊고 선명하게.',
     description: '96 kHz/24-bit 고해상도 오디오와 멀티 시스템 연결을 지원하는 게이밍 DAC입니다.',
-    image: '/Project_steelseries_img/m11.webp',
+    image: assetUrl('m11.webp'),
     specs: ['96 kHz / 24-bit', 'ESS Sabre DAC', 'Multi System', 'Sonar Audio'],
   },
   {
@@ -138,7 +140,7 @@ export const products = [
     price: '52,000원',
     tagline: '움직임을 위한 더 넓고 안정적인 표면.',
     description: '미세 직조 패브릭 표면과 미끄럼 방지 고무 베이스를 사용한 대형 게이밍 마우스패드입니다.',
-    image: '/Project_steelseries_img/m12.webp',
+    image: assetUrl('m12.webp'),
     specs: ['900 × 400 mm', 'Micro-Woven', 'Non-Slip Base', 'Washable'],
   },
 ]
