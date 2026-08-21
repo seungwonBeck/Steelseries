@@ -1,22 +1,24 @@
 import { ArrowUp, ArrowUpRight } from 'lucide-react'
+import { assetUrl } from '../utils/assetUrl'
 
 const footerGroups = [
   {
-    title: '01 / 제품',
+    title: '제품',
     items: [
-      { label: '오디오', category: '헤드셋' },
       { label: '헤드셋', category: '헤드셋' },
       { label: '마우스', category: '마우스' },
       { label: '키보드', category: '키보드' },
-      { label: '마우스 패드', category: '기타' },
-      { label: '컨트롤러', category: '기타' },
-      { label: '액세서리', category: '기타' },
-      { label: '세일', category: '전체' },
+      { label: '마우스패드', category: '마우스패드' },
+      { label: '마이크', category: '마이크' },
+      { label: '스피커', category: '스피커' },
+      { label: '컨트롤러', category: '컨트롤러' },
+      { label: '액세서리', category: '액세서리' },
+      { label: '번들', category: '번들' },
       { label: '모든 제품', category: '전체' },
     ],
   },
   {
-    title: '02 / 게이밍',
+    title: '게이밍',
     items: [
       { label: 'e스포츠', section: 'gaming' },
       { label: '제휴 프로그램', section: 'gaming' },
@@ -24,7 +26,7 @@ const footerGroups = [
     ],
   },
   {
-    title: '03 / 드라이버 및 지원',
+    title: '드라이버 및 지원',
     items: [
       { label: '소프트웨어', section: 'software' },
       { label: '지원', href: 'https://support.steelseries.com/' },
@@ -35,7 +37,7 @@ const footerGroups = [
     ],
   },
   {
-    title: '04 / SteelSeries',
+    title: 'SteelSeries',
     items: [
       { label: '블로그', section: 'about' },
       { label: '테크 블로그', section: 'about' },
@@ -118,9 +120,14 @@ const Footer = ({ onSelectCategory, onNavigateSection }) => {
       </div>
 
       <div className="site-footer__bottom">
-        <strong className="site-footer__wordmark">steelseries</strong>
-        <p>REACT PRODUCT MENU STUDY / 2026</p>
-        <p>NOT AN OFFICIAL STEELSERIES STORE</p>
+        <button
+          className="site-footer__brand"
+          type="button"
+          aria-label="페이지 맨 위로 이동"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        >
+          <img src={assetUrl('logo.png')} alt="SteelSeries" />
+        </button>
       </div>
     </footer>
   )

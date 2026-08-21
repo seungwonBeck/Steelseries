@@ -71,6 +71,7 @@ const App = () => {
 
     window.setTimeout(() => {
       document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' })
+      window.dispatchEvent(new CustomEvent('home-slider:navigate', { detail: sectionId }))
     }, 0)
   }
 
